@@ -22,8 +22,29 @@
 </p>
 
 <p align="center">
-  <img src="imagenes/launcher-inicio.png" alt="Pantalla de inicio del launcher" width="860">
+  <img src="assets/demo-rendimiento.gif" alt="El launcher abriendo en menos de un segundo, con el estado del servidor y la skin en 3D" width="680">
 </p>
+
+<table>
+  <tr>
+    <th width="50%">La comunidad sin abrir el navegador</th>
+    <th width="50%">Siempre actualizado y listo para jugar</th>
+  </tr>
+  <tr>
+    <td><img src="assets/demo-comunidad.gif" alt="Recorrido por las clasificaciones, los clanes y los perfiles de jugadores" width="100%"></td>
+    <td><img src="assets/demo-updates.gif" alt="Anuncios, videos, actualización en un clic y botón de jugar" width="100%"></td>
+  </tr>
+</table>
+
+## Pesa poco, para que Minecraft tenga más
+
+| Al abrir | Memoria en uso | Instalador |
+| :---: | :---: | :---: |
+| **0,8 segundos** | **150 MB** | **15 MB** |
+
+El launcher está hecho en Rust y no trae un navegador propio: usa el componente web que Windows ya tiene.
+
+<sub>Medido con la versión 2.4.0 en Windows 11, con un Ryzen 9 5900XT y 32 GB de RAM: promedio de cinco arranques y memoria privada de todos sus procesos en la pantalla de inicio. En otro equipo los números pueden cambiar.</sub>
 
 ## Cómo instalarlo
 
