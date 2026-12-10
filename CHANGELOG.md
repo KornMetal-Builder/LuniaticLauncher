@@ -1,5 +1,11 @@
 # Cambios
 
+## 2.4.0
+
+- Nueva sección de clasificaciones: tiempo jugado, votos, asesinatos, dinero, oficios y clanes.
+- Nueva sección de clanes, con buscador y la ficha de cada uno.
+- Nueva sección de perfiles: busca cualquier jugador o mira el tuyo.
+
 ## 2.3.3
 
 - Si el juego no abre por la tarjeta gráfica o por falta de memoria, el launcher ahora te lo explica.

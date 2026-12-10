@@ -52,6 +52,7 @@ No hace falta tener Minecraft instalado ni cuenta premium.
 - **El servidor ya agregado.** Puedes entrar directo desde el botón de jugar.
 - **Menú Luniatic dentro del juego.** Se abre con Shift derecho: FPS, teclas en pantalla, armadura, coordenadas y más.
 - **Noticias del servidor.** Anuncios, eventos, los últimos Shorts del canal y el Top del Mes.
+- **La comunidad dentro del launcher.** Clasificaciones, clanes y el perfil de cada jugador, con tu propio perfil a un clic.
 - **Se actualiza solo.** Cuando sale una versión nueva, te avisa y la instala con un clic.
 
 <p align="center">
