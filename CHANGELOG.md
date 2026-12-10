@@ -1,5 +1,9 @@
 # Cambios
 
+## 2.3.2
+
+- Arreglado el error "Sin conexión con github.com" al descargar Java en equipos con Windows recién instalado.
+
 ## 2.3.1
 
 - Ajustes menores.
