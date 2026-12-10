@@ -1,5 +1,10 @@
 # Cambios
 
+## 2.3.3
+
+- Si el juego no abre por la tarjeta gráfica o por falta de memoria, el launcher ahora te lo explica.
+- Aviso en la pantalla de inicio para equipos con menos de 4 GB de RAM.
+
 ## 2.3.2
 
 - Arreglado el error "Sin conexión con github.com" al descargar Java en equipos con Windows recién instalado.

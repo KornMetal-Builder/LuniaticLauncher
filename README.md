@@ -36,7 +36,14 @@ La primera vez tarda unos minutos porque descarga Minecraft, Java y los mods. La
 > [!NOTE]
 > Es posible que Windows muestre el aviso **"Windows protegió su PC"**, porque el instalador no tiene firma digital. Pulsa **Más información** y luego **Ejecutar de todas formas**. Descárgalo siempre desde esta página.
 
-**Necesitas:** Windows 10 u 11 de 64 bits y conexión a internet. No hace falta tener Minecraft instalado ni cuenta premium.
+**Necesitas:**
+
+- Windows 10 u 11 de 64 bits
+- 4 GB de RAM como mínimo (8 GB recomendado)
+- Una tarjeta gráfica compatible con OpenGL 3.3, con sus controladores al día. Las máquinas virtuales no suelen cumplirlo
+- Conexión a internet
+
+No hace falta tener Minecraft instalado ni cuenta premium.
 
 ## Qué trae
 
