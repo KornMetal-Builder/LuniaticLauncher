@@ -1,0 +1,57 @@
+{
+  "announcements": [
+    {
+      "id": "lunadeath",
+      "featured": true,
+      "title": "LunaDeath",
+      "summary": "Las estrellas no son eternas. Survival Hardcore de 22 días con dificultad que sube cada día.",
+      "date": "26 de diciembre",
+      "image": "lunadeath",
+      "highlights": [
+        { "label": "Top 1", "value": "Rango Lunático permanente" },
+        { "label": "Top 2", "value": "Rango Lunático 60 días" },
+        { "label": "Top 3", "value": "Cósmico 60 días" }
+      ]
+    },
+    {
+      "id": "actualizacion-1-11-0",
+      "featured": true,
+      "title": "Actualización 1.11.0",
+      "summary": "KOTH, el rey de la lana: un sábado o domingo por semana, entre las 16 y las 19 (Argentina). Agarra la lana, aguántala y suma puntos. Además: menú nuevo de /warp, fichas de jugador, /bailes, degradados de nombre y mejoras del anticheat.",
+      "date": "2 de diciembre",
+      "highlights": [
+        { "label": "Puesto 1", "value": "$25.000" },
+        { "label": "Puesto 2", "value": "$15.000" },
+        { "label": "Puesto 3", "value": "$5.000, y $2.000 a quien sume 10 pts" }
+      ],
+      "link": { "label": "Ver en Discord", "url": "https://discord.gg/bbRq6kN4Nq" }
+    },
+    {
+      "id": "staff",
+      "title": "Postulaciones de staff abiertas",
+      "summary": "Se buscan ayudantes, builders, moderadores y más.",
+      "image": "staff",
+      "link": { "label": "Postulación", "url": "https://forms.gle/BNKai5sR6c1qvRgX7" }
+    }
+  ],
+  "events": [
+    {
+      "id": "luna-sangrienta",
+      "title": "Luna Sangrienta",
+      "summary": "Una noche más larga con monstruos propios, premios y el Coloso, un zombi gigante con ataques especiales.",
+      "image": "coloso"
+    },
+    {
+      "id": "dragon-lunar",
+      "title": "Dragón Lunar",
+      "summary": "Un jefe en el End que tira rayos, abre grietas y se pelea entre todos.",
+      "image": "dragon-lunar"
+    },
+    {
+      "id": "meteoritos",
+      "title": "Meteoritos",
+      "summary": "Caen en cualquier parte del mapa, con mobs ígneos, un guardián y un cofre para el primero que llega.",
+      "image": "meteorito"
+    }
+  ]
+}
