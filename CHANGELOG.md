@@ -1,5 +1,11 @@
 # Cambios
 
+## 2.5.0
+
+- Mejoras de seguridad y estabilidad.
+- Arreglado un fallo que podía cerrar el launcher al revisar un mod dañado.
+- Las versiones nuevas de los mods se instalan tres días después de publicarse, para evitar que llegue una con problemas.
+
 ## 2.4.0
 
 - Nueva sección de clasificaciones: tiempo jugado, votos, asesinatos, dinero, oficios y clanes.

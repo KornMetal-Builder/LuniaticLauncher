@@ -46,6 +46,12 @@ El launcher está hecho en Rust y no trae un navegador propio: usa el componente
 
 <sub>Medido con la versión 2.4.0 en Windows 11, con un Ryzen 9 5900XT y 32 GB de RAM: promedio de cinco arranques y memoria privada de todos sus procesos en la pantalla de inicio. En otro equipo los números pueden cambiar.</sub>
 
+## Comparado con otros launchers
+
+<p align="center">
+  <img src="assets/comparativa.png" alt="Tabla comparativa. Luniatic permite jugar sin cuenta premium, trae el servidor agregado, clasificaciones, clanes, perfiles, anuncios y mods de rendimiento, pero solo juega la versión 26.3. El launcher oficial, Lunar Client y Prism Launcher permiten otras versiones y piden cuenta de Microsoft." width="860">
+</p>
+
 ## Cómo instalarlo
 
 1. Entra en [la última versión](https://github.com/KornMetal-Builder/LuniaticLauncher/releases/latest) y descarga el archivo `LuniaticLauncher-Setup-x.x.x.exe`.
