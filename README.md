@@ -36,20 +36,28 @@
   </tr>
 </table>
 
-## Pesa poco, para que Minecraft tenga más
+## Ligero y rápido
 
-| Al abrir | Memoria en uso | Instalador |
-| :---: | :---: | :---: |
-| **0,8 segundos** | **150 MB** | **15 MB** |
-
-El launcher está hecho en Rust y no trae un navegador propio: usa el componente web que Windows ya tiene.
-
-<sub>Medido con la versión 2.4.0 en Windows 11, con un Ryzen 9 5900XT y 32 GB de RAM: promedio de cinco arranques y memoria privada de todos sus procesos en la pantalla de inicio. En otro equipo los números pueden cambiar.</sub>
-
-## Comparado con otros launchers
+<table align="center">
+  <tr>
+    <th width="220">Al abrir</th>
+    <th width="220">Memoria en uso</th>
+    <th width="220">Instalador</th>
+  </tr>
+  <tr>
+    <td align="center"><b>0,8 segundos</b></td>
+    <td align="center"><b>150 MB</b></td>
+    <td align="center"><b>15 MB</b></td>
+  </tr>
+</table>
 
 <p align="center">
-  <img src="assets/comparativa.png" alt="Tabla comparativa. Luniatic permite jugar sin cuenta premium, trae el servidor agregado, clasificaciones, clanes, perfiles, anuncios y mods de rendimiento, pero solo juega la versión 26.3. El launcher oficial, Lunar Client y Prism Launcher permiten otras versiones y piden cuenta de Microsoft." width="860">
+  Está hecho en Rust y no trae un navegador propio: usa el componente web que Windows ya tiene.<br>
+  Y con los mods de rendimiento que trae, Minecraft va a más FPS que sin ellos.
+</p>
+
+<p align="center">
+  <img src="assets/comparativa-fps.png" alt="Gráfica de FPS durante la partida. Luniatic se mantiene cerca de los 1000 FPS y Minecraft sin mods cerca de los 570: en promedio, 1,7 veces más." width="860">
 </p>
 
 ## Cómo instalarlo
