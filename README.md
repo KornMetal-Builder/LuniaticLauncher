@@ -76,7 +76,7 @@ La primera vez tarda unos minutos porque descarga Minecraft, Java y los mods. La
 - Windows 10 u 11 de 64 bits
 - 4 GB de RAM como mínimo (8 GB recomendado)
 - Una tarjeta gráfica compatible con OpenGL 3.3, con sus controladores al día. Las máquinas virtuales no suelen cumplirlo
-- Conexión a internet
+- Conexión a internet para instalarlo y para entrar al servidor
 
 No hace falta tener Minecraft instalado ni cuenta premium.
 
@@ -88,6 +88,8 @@ No hace falta tener Minecraft instalado ni cuenta premium.
 - **Menú Luniatic dentro del juego.** Se abre con Shift derecho: FPS, CPS, teclas en pantalla, armadura, coordenadas, ping y más. Con filtros, buscador, perfiles de configuración y editor para mover cada módulo donde quieras.
 - **Noticias del servidor.** Anuncios, eventos, los últimos Shorts del canal y el Top del Mes.
 - **La comunidad dentro del launcher.** Clasificaciones, clanes y el perfil de cada jugador, con tu propio perfil a un clic.
+- **Abre lo que ya tienes.** Con el juego instalado no espera a ningún servicio, ni siquiera a internet.
+- **Si algo se rompe.** Desde Ajustes compruebas y reparas la instalación, guardas copias de tus ajustes y ves cuánto espacio ocupa.
 - **Se actualiza solo.** Cuando sale una versión nueva, te avisa y la instala con un clic.
 
 <p align="center">

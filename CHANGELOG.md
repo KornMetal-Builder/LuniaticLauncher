@@ -1,5 +1,17 @@
 # Cambios
 
+## 2.7.0
+
+- Jugar ya no espera a ningún servicio: con todo instalado abre enseguida, también sin internet.
+- Si una actualización de un mod falla, se conserva la versión que ya tenías.
+- En Ajustes puedes comprobar y reparar la instalación.
+- Copias de seguridad de tus cuentas, ajustes y perfiles del HUD.
+- Puedes ver cuánto espacio ocupa el juego y borrar lo que sobra.
+- Campana de avisos arriba: actualizaciones, cierres del juego y mods bloqueados.
+- Si el juego se cierra, el launcher explica más causas.
+- El estado del servidor muestra a qué hora se comprobó por última vez.
+- Versiones ya no repite la lista de mods; se gestionan desde Mods.
+
 ## 2.6.0
 
 - Menú de Luniatic dentro del juego (Shift derecho) con diseño nuevo: pestañas arriba, filtros por categoría y buscador.
