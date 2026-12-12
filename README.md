@@ -85,7 +85,7 @@ No hace falta tener Minecraft instalado ni cuenta premium.
 - **Todo instalado de una vez.** Minecraft 26.3, Java y Fabric, sin configurar nada.
 - **Mods de rendimiento** para ganar FPS, además del chat de voz por proximidad del servidor.
 - **El servidor ya agregado.** Puedes entrar directo desde el botón de jugar.
-- **Menú Luniatic dentro del juego.** Se abre con Shift derecho: FPS, teclas en pantalla, armadura, coordenadas y más.
+- **Menú Luniatic dentro del juego.** Se abre con Shift derecho: FPS, CPS, teclas en pantalla, armadura, coordenadas, ping y más. Con filtros, buscador, perfiles de configuración y editor para mover cada módulo donde quieras.
 - **Noticias del servidor.** Anuncios, eventos, los últimos Shorts del canal y el Top del Mes.
 - **La comunidad dentro del launcher.** Clasificaciones, clanes y el perfil de cada jugador, con tu propio perfil a un clic.
 - **Se actualiza solo.** Cuando sale una versión nueva, te avisa y la instala con un clic.
@@ -96,9 +96,30 @@ No hace falta tener Minecraft instalado ni cuenta premium.
 
 ## Dentro del juego
 
-| Pantalla de inicio | Menú Luniatic |
-| :---: | :---: |
-| <img src="imagenes/juego-inicio.png" alt="Menú principal de Minecraft con la identidad de Luniatic" width="420"> | <img src="imagenes/juego-menu.png" alt="Menú Luniatic con los módulos en pantalla" width="420"> |
+<p align="center">
+  <img src="imagenes/juego-inicio.png" alt="Menú principal de Minecraft con la identidad de Luniatic" width="860">
+</p>
+
+### El menú Luniatic
+
+Se abre con **Shift derecho**. Activas o apagas cada módulo con un clic, los buscas por nombre o por categoría y, con el engranaje, ajustas su color, tamaño y fondo viendo una vista previa.
+
+<p align="center">
+  <img src="imagenes/juego-menu.png" alt="Menú Luniatic con los módulos en tarjetas, filtros por categoría y buscador" width="860">
+</p>
+
+<table>
+  <tr>
+    <th width="50%">Ajustes de cada módulo</th>
+    <th width="50%">Perfiles de configuración</th>
+  </tr>
+  <tr>
+    <td><img src="imagenes/juego-ajustes.png" alt="Ajustes del módulo de FPS con color, escala, fondo y vista previa" width="100%"></td>
+    <td><img src="imagenes/juego-perfiles.png" alt="Lista de perfiles para guardar y cambiar de configuración" width="100%"></td>
+  </tr>
+</table>
+
+Cada perfil guarda qué módulos tienes activos, sus ajustes y su posición en pantalla, así que puedes cambiar entre uno para PvP y otro para construir en un clic. El menú también tiene la pestaña **Mods Instalados**, el **Editor HUD** para arrastrar los módulos y un acceso a la tienda en **Premium**.
 
 ## Preguntas frecuentes
 
