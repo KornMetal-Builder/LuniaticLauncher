@@ -1,5 +1,11 @@
 # Cambios
 
+## 2.6.0
+
+- Menú de Luniatic dentro del juego (Shift derecho) con diseño nuevo: pestañas arriba, filtros por categoría y buscador.
+- Tarjetas más limpias, ajustes de cada módulo con sliders y animaciones suaves.
+- Nueva pestaña Premium con acceso a la tienda.
+
 ## 2.5.0
 
 - Mejoras de seguridad y estabilidad.
