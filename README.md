@@ -88,6 +88,7 @@ No hace falta tener Minecraft instalado ni cuenta premium.
 - **Menú Luniatic dentro del juego.** Se abre con Shift derecho: FPS, CPS, teclas en pantalla, armadura, coordenadas, ping y más. Con filtros, buscador, perfiles de configuración y editor para mover cada módulo donde quieras.
 - **Noticias del servidor.** Anuncios, eventos, los últimos Shorts del canal y el Top del Mes.
 - **La comunidad dentro del launcher.** Clasificaciones, clanes y el perfil de cada jugador, con tu propio perfil a un clic.
+- **Reconoces a los tuyos.** Quienes juegan con el launcher llevan la media luna de Luniatic junto al nombre.
 - **Abre lo que ya tienes.** Con el juego instalado no espera a ningún servicio, ni siquiera a internet.
 - **Si algo se rompe.** Desde Ajustes compruebas y reparas la instalación, guardas copias de tus ajustes y ves cuánto espacio ocupa.
 - **Se actualiza solo.** Cuando sale una versión nueva, te avisa y la instala con un clic. Las actualizaciones automáticas se pueden apagar en Ajustes.

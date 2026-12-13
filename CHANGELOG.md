@@ -1,5 +1,11 @@
 # Cambios
 
+## 2.9.0
+
+- Verás la media luna de Luniatic junto al nombre de quienes juegan con el launcher, sobre su cabeza y en la lista de Tab. En Tab aparece en quienes ya hayas tenido cerca.
+- Versiones tiene una tarjeta con imagen para cada versión.
+- En el inicio, la flecha junto a Jugar cambia entre la 26.3 y la 26.4 al momento.
+
 ## 2.8.0
 
 - Ya puedes jugar en la 26.4: elígela en Versiones. La 26.3 sigue siendo la versión principal.
