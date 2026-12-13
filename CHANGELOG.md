@@ -1,5 +1,14 @@
 # Cambios
 
+## 2.8.0
+
+- Ya puedes jugar en la 26.4: elígela en Versiones. La 26.3 sigue siendo la versión principal.
+- Cada versión tiene sus propios mundos, ajustes y mods. La 26.4 empieza limpia.
+- El menú de Luniatic y los módulos en pantalla funcionan en las dos.
+- En Ajustes puedes apagar las actualizaciones automáticas del launcher y las de los mods, cada una por separado.
+- El clic derecho ya no abre el menú del navegador.
+- AppleSkin todavía no tiene versión para la 26.4, así que ahí no se instala.
+
 ## 2.7.0
 
 - Jugar ya no espera a ningún servicio: con todo instalado abre enseguida, también sin internet.
