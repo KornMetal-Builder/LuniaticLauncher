@@ -14,15 +14,14 @@
       ]
     },
     {
-      "id": "actualizacion-1-11-0",
+      "id": "actualizacion-1-13-0",
       "featured": true,
-      "title": "Actualización 1.11.0",
-      "summary": "KOTH, el rey de la lana: un sábado o domingo por semana, entre las 16 y las 19 (Argentina). Agarra la lana, aguántala y suma puntos. Además: menú nuevo de /warp, fichas de jugador, /bailes, degradados de nombre y mejoras del anticheat.",
-      "date": "2 de diciembre",
+      "title": "Actualización 1.13.0",
+      "summary": "Luniatic ya está en la 26.4 y se entra con cualquier versión desde la 1.21. Bedrock sigue entrando como siempre, ya con la 26.70. Lo nuevo de la 26.4 aparece en las zonas que todavía no se exploraron. Además: reclutamiento de clanes, visitas a terrenos, /ah con categorías y búsqueda en castellano, y menús nuevos en Bedrock.",
       "highlights": [
-        { "label": "Puesto 1", "value": "$25.000" },
-        { "label": "Puesto 2", "value": "$15.000" },
-        { "label": "Puesto 3", "value": "$5.000, y $2.000 a quien sume 10 pts" }
+        { "label": "/vincular", "value": "Tu rol en Discord y una Caja de la Suerte" },
+        { "label": "Clanes", "value": "Niveles con el banco, usando /clan rankup" },
+        { "label": "Oficios", "value": "50 % más en tus primeras 20 horas" }
       ],
       "link": { "label": "Ver en Discord", "url": "https://discord.gg/bbRq6kN4Nq" }
     },
