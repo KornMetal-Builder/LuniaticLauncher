@@ -82,7 +82,8 @@ No hace falta tener Minecraft instalado ni cuenta premium.
 
 ## Qué trae
 
-- **Todo instalado de una vez.** Minecraft 26.3 o 26.4, Java y Fabric, sin configurar nada.
+- **Todo instalado de una vez.** Minecraft, Java y Fabric, sin configurar nada.
+- **Elige la versión.** 26.4, 26.3, 26.2, 26.1, 1.21.11, 1.21.8, 1.21.4 o 1.21, todas con el menú de Luniatic.
 - **Mods de rendimiento** para ganar FPS, además del chat de voz por proximidad del servidor.
 - **El servidor ya agregado.** Puedes entrar directo desde el botón de jugar.
 - **Menú Luniatic dentro del juego.** Se abre con Shift derecho: FPS, CPS, teclas en pantalla, armadura, coordenadas, ping y más. Con filtros, buscador, perfiles de configuración y editor para mover cada módulo donde quieras.

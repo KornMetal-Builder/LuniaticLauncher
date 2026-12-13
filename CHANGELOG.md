@@ -1,5 +1,14 @@
 # Cambios
 
+## 2.10.0
+
+- Hay seis versiones más para elegir: 26.2, 26.1, 1.21.11, 1.21.8, 1.21.4 y 1.21.
+- El menú de Luniatic, los módulos en pantalla y la media luna junto al nombre funcionan en las ocho.
+- La 26.4 pasa a ser la versión principal. Si ya tenías el launcher, sigues en la que habías elegido.
+- Versiones tiene un diseño nuevo y una imagen para cada una.
+- Cada versión guarda sus propios mundos, ajustes y mods.
+- En la 1.21 no se instala Zoomify, porque con él el juego no arranca.
+
 ## 2.9.0
 
 - Verás la media luna de Luniatic junto al nombre de quienes juegan con el launcher, sobre su cabeza y en la lista de Tab. En Tab aparece en quienes ya hayas tenido cerca.
