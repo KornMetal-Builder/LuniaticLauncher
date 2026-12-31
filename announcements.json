@@ -1,11 +1,21 @@
 {
+  "updated": "2026-12-30",
+  "banner": {
+    "title": "LunaDeath",
+    "summary": "Modalidad temporal PermaDeath, aparte del survival",
+    "detail": "Ya empezó, entra con la IP luniatic.net",
+    "endsAt": "2027-01-17T00:00:00-03:00",
+    "link": { "label": "Ver más", "url": "https://discord.gg/bbRq6kN4Nq" }
+  },
   "announcements": [
     {
       "id": "lunadeath",
       "featured": true,
       "title": "LunaDeath",
-      "summary": "Las estrellas no son eternas. Survival Hardcore de 22 días con dificultad que sube cada día.",
-      "date": "26 de diciembre",
+      "summary": "Las estrellas no son eternas. Son 22 días de survival hardcore y la dificultad sube día a día. Se juega dentro de Luniatic, con la misma IP y sin instalar nada: toca la brújula del Lobby y elige Hardcore LunaDeath.",
+      "date": "Ya empezó",
+      "startsAt": "2026-12-26T18:00:00-03:00",
+      "endsAt": "2027-01-17T00:00:00-03:00",
       "image": "lunadeath",
       "highlights": [
         { "label": "Top 1", "value": "Rango Lunático permanente" },
@@ -14,23 +24,51 @@
       ]
     },
     {
-      "id": "actualizacion-1-13-0",
+      "id": "actualizacion-1-14-0",
       "featured": true,
-      "title": "Actualización 1.13.0",
-      "summary": "Luniatic ya está en la 26.4 y se entra con cualquier versión desde la 1.21. Bedrock sigue entrando como siempre, ya con la 26.70. Lo nuevo de la 26.4 aparece en las zonas que todavía no se exploraron. Además: reclutamiento de clanes, visitas a terrenos, /ah con categorías y búsqueda en castellano, y menús nuevos en Bedrock.",
+      "title": "Actualización 1.14.0: ¡ahora tenemos Lobby!",
+      "summary": "Al entrar a Luniatic apareces en el Lobby, la sala desde donde eliges a qué modalidad jugar. Para seguir en el Survival cruza su portal o usa la brújula: llegas al mismo lugar donde te quedaste, con todas tus cosas. Si el Survival se reinicia ya no te desconecta: esperas en el Lobby y vuelves solo.",
+      "date": "22 de diciembre",
       "highlights": [
-        { "label": "/vincular", "value": "Tu rol en Discord y una Caja de la Suerte" },
-        { "label": "Clanes", "value": "Niveles con el banco, usando /clan rankup" },
-        { "label": "Oficios", "value": "50 % más en tus primeras 20 horas" }
+        { "label": "/tienda", "value": "Los rangos con sus precios y beneficios" },
+        { "label": "/koth top clanes", "value": "Clasificación de clanes del KOTH" },
+        { "label": "Clanes", "value": "Hasta 40 miembros desde el principio" }
+      ],
+      "changes": [
+        {
+          "title": "Agregado",
+          "items": [
+            "Navidad en el spawn: nieve, árbol gigante y regalos, hasta el 6 de enero.",
+            "Tablas de estadísticas en el spawn, con la figura del primero de cada una.",
+            "/tienda: menú con los rangos, precios y beneficios.",
+            "Bedrock: ventanas propias en /shop, /pw, /kit, /tokens, /heads, /cosmeticos y /rango.",
+            "/koth top clanes: clasificación de clanes del KOTH.",
+            "Compatibilidad con Minecraft 26.4.1."
+          ]
+        },
+        {
+          "title": "Cambiado",
+          "items": [
+            "Clanes de hasta 40 miembros desde el principio.",
+            "Mundo normal ampliado a 25.000 bloques de radio.",
+            "KOTH: la lana pesa más cada minuto y hay daño entre miembros del mismo clan.",
+            "Ficha de otro jugador con shift + clic derecho.",
+            "Mascotas que se apartan si estorban, y /pet guardar.",
+            "Mensajes de error en español al entrar desde Bedrock."
+          ]
+        },
+        {
+          "title": "Arreglado",
+          "items": [
+            "Carga del mundo al volar con élitros.",
+            "Expulsión al usar recetas de otra estación en el libro de recetas.",
+            "Menos expulsiones por \"too many packets\".",
+            "Muertes en el spawn al volver de la arena del KOTH.",
+            "Varios arreglos y mejoras de estabilidad."
+          ]
+        }
       ],
       "link": { "label": "Ver en Discord", "url": "https://discord.gg/bbRq6kN4Nq" }
-    },
-    {
-      "id": "staff",
-      "title": "Postulaciones de staff abiertas",
-      "summary": "Se buscan ayudantes, builders, moderadores y más.",
-      "image": "staff",
-      "link": { "label": "Postulación", "url": "https://forms.gle/BNKai5sR6c1qvRgX7" }
     }
   ],
   "events": [

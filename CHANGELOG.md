@@ -1,5 +1,18 @@
 # Cambios
 
+## 3.0.0
+
+- El launcher estrena el diseño de la página de Luniatic: mismos colores, letra, botones y paisajes. El menú sigue a la izquierda.
+- Clasificaciones, Clanes y Jugadores están rehechos: podio con los tres primeros en 3D, tabla con buscador, clanes con su estandarte y perfiles con logros, oficios y puestos.
+- Nueva sección Cómo entrar, con los pasos para celular y PC, el puerto de Bedrock y las dudas más comunes.
+- La tienda muestra lo mismo que la web: rangos por tiempo y permanentes, comparación de beneficios, habilidades, lotes, packs de bloques y la oferta activa con su cuenta atrás.
+- Novedades al día: LunaDeath ya empezó, y la lista completa de la actualización 1.14.0 del servidor.
+- El inicio muestra la comunidad en vivo: quién juega más, quién vota más y los mejores clanes.
+- Gasta mucho menos: en reposo usa unas seis veces menos procesador que la 2.10.0, y al minimizarlo libera memoria. El instalador pesa 6 MB en lugar de 15.
+- La skin de tu personaje aparece al instante, también sin internet.
+- El launcher ya no hace saltar el aviso del firewall de Windows. Si aparece al abrir Minecraft, puedes pulsar Cancelar: el servidor y la voz funcionan igual.
+- Si tienes apagadas las animaciones de Windows, el launcher lo respeta y las activas tú con un botón.
+
 ## 2.10.0
 
 - Hay seis versiones más para elegir: 26.2, 26.1, 1.21.11, 1.21.8, 1.21.4 y 1.21.

@@ -22,17 +22,17 @@
 </p>
 
 <p align="center">
-  <img src="assets/demo-rendimiento.gif" alt="El launcher abriendo en menos de un segundo, con el estado del servidor y la skin en 3D" width="680">
+  <img src="assets/demo-rendimiento.gif" alt="Inicio del launcher con el personaje en 3D, el cambio rápido de versión y el estado del servidor" width="680">
 </p>
 
 <table>
   <tr>
     <th width="50%">La comunidad sin abrir el navegador</th>
-    <th width="50%">Siempre actualizado y listo para jugar</th>
+    <th width="50%">Las novedades del servidor al abrir</th>
   </tr>
   <tr>
-    <td><img src="assets/demo-comunidad.gif" alt="Recorrido por las clasificaciones, los clanes y los perfiles de jugadores" width="100%"></td>
-    <td><img src="assets/demo-updates.gif" alt="Anuncios, videos, actualización en un clic y botón de jugar" width="100%"></td>
+    <td><img src="assets/demo-comunidad.gif" alt="Recorrido por las clasificaciones con su podio, los clanes y los jugadores" width="100%"></td>
+    <td><img src="assets/demo-updates.gif" alt="La comunidad en vivo, las novedades del servidor y la tienda" width="100%"></td>
   </tr>
 </table>
 
@@ -46,13 +46,14 @@
   </tr>
   <tr>
     <td align="center"><b>0,8 segundos</b></td>
-    <td align="center"><b>150 MB</b></td>
-    <td align="center"><b>15 MB</b></td>
+    <td align="center"><b>155 MB</b></td>
+    <td align="center"><b>6 MB</b></td>
   </tr>
 </table>
 
 <p align="center">
   Está hecho en Rust y no trae un navegador propio: usa el componente web que Windows ya tiene.<br>
+  Cuando cambias de ventana deja de animarse, y al minimizarlo libera memoria para el juego.<br>
   Y con los mods de rendimiento que trae, Minecraft va a más FPS que sin ellos.
 </p>
 
@@ -70,6 +71,8 @@ La primera vez tarda unos minutos porque descarga Minecraft, Java y los mods. La
 
 > [!NOTE]
 > Es posible que Windows muestre el aviso **"Windows protegió su PC"**, porque el instalador no tiene firma digital. Pulsa **Más información** y luego **Ejecutar de todas formas**. Descárgalo siempre desde esta página.
+>
+> No necesita permisos de administrador. Si Windows pregunta por el firewall al abrir Minecraft, puedes pulsar **Cancelar**: el servidor y el chat de voz funcionan igual.
 
 **Necesitas:**
 
@@ -88,7 +91,9 @@ No hace falta tener Minecraft instalado ni cuenta premium.
 - **El servidor ya agregado.** Puedes entrar directo desde el botón de jugar.
 - **Menú Luniatic dentro del juego.** Se abre con Shift derecho: FPS, CPS, teclas en pantalla, armadura, coordenadas, ping y más. Con filtros, buscador, perfiles de configuración y editor para mover cada módulo donde quieras.
 - **Noticias del servidor.** Anuncios, eventos, los últimos Shorts del canal y el Top del Mes.
-- **La comunidad dentro del launcher.** Clasificaciones, clanes y el perfil de cada jugador, con tu propio perfil a un clic.
+- **Cómo entrar.** Los pasos para celular y PC, con la IP y el puerto listos para copiar.
+- **La tienda a la vista.** Rangos, habilidades, lotes y packs con sus precios. La compra se hace en la página oficial.
+- **La comunidad dentro del launcher.** Clasificaciones con podio, clanes y el perfil de cada jugador, con el tuyo a un clic.
 - **Reconoces a los tuyos.** Quienes juegan con el launcher llevan la media luna de Luniatic junto al nombre.
 - **Abre lo que ya tienes.** Con el juego instalado no espera a ningún servicio, ni siquiera a internet.
 - **Si algo se rompe.** Desde Ajustes compruebas y reparas la instalación, guardas copias de tus ajustes y ves cuánto espacio ocupa.
@@ -156,7 +161,7 @@ En `%APPDATA%\.luniaticlauncher`. Es una carpeta aparte, así que no se mezcla c
 <summary><b>Juego en celular o consola</b></summary>
 <br>
 
-El launcher es solo para PC. Desde Minecraft Bedrock agrega el servidor `luniatic.net` con el puerto `19132`.
+El launcher es solo para PC. Desde Minecraft Bedrock agrega el servidor `luniatic.net` con el puerto `19132`. En la sección **Cómo entrar** están los pasos con imágenes.
 </details>
 
 ## ¿Algo no funciona?
